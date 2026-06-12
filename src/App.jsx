@@ -38,6 +38,15 @@ const PROJECTS = [
     repo: null,
     status: "shipped",
   },
+  {
+    id: "04",
+    name: "Resume Tailor",
+    desc: "A full-stack AI-powered app that tailors resumes to specific job postings. Users upload a resume and paste a job link — the backend scrapes and cleans the posting, then runs a two-stage OpenAI pipeline to rewrite the resume for that role. Built end-to-end with authentication, a PostgreSQL database, and deployed to AWS using Docker and Fargate.",
+    stack: ["TypeScript", "Node.js", "Express", "React", "PostgreSQL", "OpenAI API", "AWS", "Docker"],
+    link: null,
+    repo: null,
+    status: "wip",
+  },
 ];
 
 const EXPERIENCE = [

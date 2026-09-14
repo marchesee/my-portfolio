@@ -3,31 +3,32 @@ import { useState, useEffect, useRef } from "react";
 const NAV_LINKS = ["about", "skills", "projects", "experience", "contact"];
 
 const SKILLS = [
-  { category: "Languages", items: ["Java", "JavaScript", "SQL", "Apex"] },
-  { category: "Platforms & Tools", items: ["Salesforce", "GitHub", "VSCode", "Eclipse"] },
-  { category: "Core Competencies", items: ["Database Management", "Cybersecurity", "App Development", "System Design"] },
+  { category: "Languages", items: ["TypeScript", "JavaScript", "Java", "SQL", "Apex"] },
+  { category: "Frameworks & Runtime", items: ["React", "Node.js", "Express"] },
+  { category: "Platforms & Tools", items: ["PostgreSQL", "Docker", "AWS", "Salesforce", "Git", "VSCode"] },
+  { category: "Core Competencies", items: ["Full-Stack Development", "Database Management", "Cybersecurity", "System Design", "API Integration"] },
   { category: "Soft Skills", items: ["Team Collaboration", "Problem Solving", "Technical Writing", "Compliance Documentation"] },
-  { category: "Relevant Courses", items: ["Comp Sci 1+2", "Computer Organization ", "Calculus 1+2", "Discrete Math"] },
+  { category: "Relevant Courses", items: ["Comp Sci 1+2", "Computer Organization", "Calculus 1+2", "Discrete Math"] },
 ];
 
 const PROJECTS = [
   {
     id: "01",
-    name: "Alvirdle",
-    desc: "A Wordle-style word guessing game built for Alvirne High School — custom word list, daily puzzle rotation, and shareable results, all running in the browser with no backend.",
-    stack: ["JavaScript", "HTML", "CSS"],
-    link: null,
+    name: "Varenis Apparel",
+    desc: "A clothing brand e-commerce store co-founded and built end-to-end, from custom backend to storefront. Integrated with Printful for fulfillment and Stripe for live payments, backed by PostgreSQL on Neon. Handles per-address shipping rates, international orders, and legal checkout requirements — deployed on Render and Vercel.",
+    stack: ["React", "Node.js", "PostgreSQL", "Stripe", "Printful API", "Render", "Vercel"],
+    link: "https://varenisapparel.com",
     repo: null,
-    status: "shipped",
+    status: "wip",
   },
   {
     id: "02",
-    name: "The Spiral",
-    desc: "A console-based game built in Java featuring custom game logic, ASCII art, and smooth controls — all implemented from scratch without any game framework.",
-    stack: ["JavaScript", "HTML", "CSS"],
+    name: "Resume Tailor",
+    desc: "A full-stack AI-powered app that tailors resumes to specific job postings. Users upload a resume and paste a job link — the backend scrapes and cleans the posting, then runs a two-stage OpenAI pipeline to rewrite the resume for that role. Built end-to-end with authentication, a PostgreSQL database, and deployed to AWS using Docker and Fargate.",
+    stack: ["TypeScript", "Node.js", "Express", "React", "PostgreSQL", "OpenAI API", "AWS", "Docker"],
     link: null,
-    repo: "https://github.com/marchesee/CS1050-Project",
-    status: "shipped",
+    repo: null,
+    status: "wip",
   },
   {
     id: "03",
@@ -40,12 +41,21 @@ const PROJECTS = [
   },
   {
     id: "04",
-    name: "Resume Tailor",
-    desc: "A full-stack AI-powered app that tailors resumes to specific job postings. Users upload a resume and paste a job link — the backend scrapes and cleans the posting, then runs a two-stage OpenAI pipeline to rewrite the resume for that role. Built end-to-end with authentication, a PostgreSQL database, and deployed to AWS using Docker and Fargate.",
-    stack: ["TypeScript", "Node.js", "Express", "React", "PostgreSQL", "OpenAI API", "AWS", "Docker"],
+    name: "The Spiral",
+    desc: "A console-based game built in Java featuring custom game logic, ASCII art, and smooth controls — all implemented from scratch without any game framework.",
+    stack: ["JavaScript", "HTML", "CSS"],
+    link: null,
+    repo: "https://github.com/marchesee/CS1050-Project",
+    status: "shipped",
+  },
+  {
+    id: "05",
+    name: "Alvirdle",
+    desc: "A Wordle-style word guessing game built for Alvirne High School — custom word list, daily puzzle rotation, and shareable results, all running in the browser with no backend.",
+    stack: ["JavaScript", "HTML", "CSS"],
     link: null,
     repo: null,
-    status: "wip",
+    status: "shipped",
   },
 ];
 
@@ -61,10 +71,18 @@ const EXPERIENCE = [
       "Designed custom metadata tables and a CSV import process for structured data handling.",
     ],
   },
+    {
+    role: "Undergraduate Researcher",
+    company: "Wentworth Institute of Technology — with Professor Salem Othman",
+    period: "Sep 2026 – Present",
+    bullets: [
+      "Began undergraduate research with Professor Salem Othman at Wentworth.",
+    ],
+  },
   {
     role: "Guest Services & Security Associate",
     company: "Tuscan Village, Salem NH",
-    period: "May 2025 – Present",
+    period: "May 2025 – May 2026",
     bullets: [
       "Provide front-line customer service and safety/security monitoring across site operations.",
       "Proactively identify and resolve operational issues in a fast-paced public environment.",
@@ -178,7 +196,7 @@ export default function Portfolio() {
           <div style={S.terminal}>
             <div style={S.termLine}><span style={S.prompt}>eddie@cs ~</span><span style={S.cmd}> $ whoami</span></div>
             <div style={S.heroName}><TypewriterText text="Edward Marchese" delay={400} /></div>
-            <div style={S.heroSub}><span style={S.greenText}>Computer Science</span> · Freshman · Wentworth Institute of Technology</div>
+            <div style={S.heroSub}><span style={S.greenText}>Computer Science</span> · Sophomore · Wentworth Institute of Technology</div>
             <div style={{ ...S.termLine, marginTop: 20 }}><span style={S.prompt}>eddie@cs ~</span><span style={S.cmd}> $ cat about.txt</span></div>
             <p style={S.heroBio}>
               CS student with hands-on internship experience in cybersecurity, Salesforce development, and compliance engineering.
@@ -294,7 +312,7 @@ export default function Portfolio() {
         <FadeIn delay={100}>
           <div style={S.contactBox}>
             <p style={S.contactText}>
-              I'm a CS freshman actively looking for <span style={S.greenText}>internships and co-ops</span> in software development or cybersecurity.
+              I'm a CS Sophomore actively looking for <span style={S.greenText}>internships and co-ops</span> in software development or cybersecurity.
               If you're working on something interesting — or just want to connect — reach out.
             </p>
             <div style={S.contactRow}>

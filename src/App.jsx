@@ -3,8 +3,8 @@ import { useState, useEffect, useRef } from "react";
 const NAV_LINKS = ["about", "skills", "projects", "experience", "contact"];
 
 const SKILLS = [
-  { category: "Languages", items: ["TypeScript", "JavaScript", "Java", "SQL", "Apex"] },
-  { category: "Frameworks & Runtime", items: ["React", "Node.js", "Express"] },
+  { category: "Languages", items: ["TypeScript", "JavaScript", "Java", "SQL", "Apex", "Python", "C++", "HTML"] },
+  { category: "Frameworks & Runtime", items: ["React", "Node.js", "Express", "Express", "Vite"] },
   { category: "Platforms & Tools", items: ["PostgreSQL", "Docker", "AWS", "Salesforce", "Git", "VSCode"] },
   { category: "Core Competencies", items: ["Full-Stack Development", "Database Management", "Cybersecurity", "System Design", "API Integration"] },
   { category: "Soft Skills", items: ["Team Collaboration", "Problem Solving", "Technical Writing", "Compliance Documentation"] },
@@ -30,8 +30,17 @@ const PROJECTS = [
     repo: null,
     status: "wip",
   },
-  {
+    {
     id: "03",
+    name: "AI Sports Betting Bot",
+    desc: "A Python-based sports analytics bot that collects and compares betting odds across multiple sportsbooks, tracks historical line movement in SQLite, and identifies favorable odds shifts. Currently expanding with PyTorch-based predictive modeling to estimate outcomes and evaluate betting value.",
+    stack: ["Python", "Pandas", "NumPy", "scikit-learn", "PyTorch", "SQLite"],
+    link: null,
+    repo: null,
+    status: "wip",
+  },
+  {
+    id: "04",
     name: "Salesforce Security Platform",
     desc: "During my internship at AdMagic, I built a Salesforce login risk classifier flagging geographic and behavioral anomalies, authored corporate security policies covering incident response and password management, and reviewed Amazon's vendor compliance questionnaire — contributing directly to the company's security posture.",
     stack: ["Salesforce", "Apex", "Metadata API", "CSV Import", "Technical Writing", "Compliance"],
@@ -40,7 +49,7 @@ const PROJECTS = [
     status: "shipped",
   },
   {
-    id: "04",
+    id: "05",
     name: "The Spiral",
     desc: "A console-based game built in Java featuring custom game logic, ASCII art, and smooth controls — all implemented from scratch without any game framework.",
     stack: ["JavaScript", "HTML", "CSS"],
@@ -49,7 +58,7 @@ const PROJECTS = [
     status: "shipped",
   },
   {
-    id: "05",
+    id: "06",
     name: "Alvirdle",
     desc: "A Wordle-style word guessing game built for Alvirne High School — custom word list, daily puzzle rotation, and shareable results, all running in the browser with no backend.",
     stack: ["JavaScript", "HTML", "CSS"],
@@ -207,6 +216,8 @@ export default function Portfolio() {
             <div style={S.heroLinks}>
               <a style={S.pill} href="https://www.linkedin.com/in/edward-m-546166292/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
               <a style={S.pill} href="mailto:eddiemarchese132@gmail.com">Email ↗</a>
+              <a style={S.pill} href="https://claude.ai/artifact/Ng3xM7nEpp73S1DMYCdKqb" target="_blank" rel="noreferrer">Blog ↗</a>
+              <a style={S.pill} href="https://drive.google.com/uc?export=download&id=1mCfhmVEYadGLiDuSi8UrSUnrsIS76S2u" target="_blank" rel="noreferrer">Resume ↓</a>
             </div>
           </div>
         </div>

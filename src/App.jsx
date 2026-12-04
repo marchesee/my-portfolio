@@ -5,8 +5,9 @@ const NAV_LINKS = ["about", "skills", "projects", "experience", "contact"];
 const SKILLS = [
   { category: "Languages", items: ["Python", "JavaScript", "TypeScript", "Java", "C++", "SQL", "HTML"] },
   { category: "Frameworks & Tools", items: ["React", "Node.js", "Express", "Vite", "Docker", "AWS", "Git", "Linux", "Salesforce", "VirtualBox", "VSCode"] },
-  { category: "AI & Databases", items: ["OpenAI API", "Claude", "PostgreSQL", "MySQL", "SQLite", "REST APIs"] },
+  { category: "AI & Databases", items: ["OpenAI API", "Claude", "PostgreSQL", "MySQL", "SQLite", "REST APIs", "ChatGPT"] },
   { category: "Networking & Security", items: ["WireGuard", "VPNs", "Wireshark", "tcpdump", "Networking", "JWT Auth", "Cybersecurity", "Compliance"] },
+  { category: "Relevant Coursework", items: ["Computer Science 1 & 2", "Computer Organization", "Discrete Mathematics", "Data Structures", "Calculus 1 & 2", "Network Programming", "Linear Algebra & Matrix Theory", "Physics 1"] },
 ];
 
 const PROJECTS = [

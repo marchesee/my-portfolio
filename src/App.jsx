@@ -3,12 +3,10 @@ import { useState, useEffect, useRef } from "react";
 const NAV_LINKS = ["about", "skills", "projects", "experience", "contact"];
 
 const SKILLS = [
-  { category: "Languages", items: ["TypeScript", "JavaScript", "Java", "SQL", "Apex", "Python", "C++", "HTML"] },
-  { category: "Frameworks & Runtime", items: ["React", "Node.js", "Express", "Express", "Vite"] },
-  { category: "Platforms & Tools", items: ["PostgreSQL", "Docker", "AWS", "Salesforce", "Git", "VSCode"] },
-  { category: "Core Competencies", items: ["Full-Stack Development", "Database Management", "Cybersecurity", "System Design", "API Integration"] },
-  { category: "Soft Skills", items: ["Team Collaboration", "Problem Solving", "Technical Writing", "Compliance Documentation"] },
-  { category: "Relevant Courses", items: ["Comp Sci 1+2", "Computer Organization", "Calculus 1+2", "Discrete Math"] },
+  { category: "Languages", items: ["Python", "JavaScript", "TypeScript", "Java", "C++", "SQL", "HTML"] },
+  { category: "Frameworks & Tools", items: ["React", "Node.js", "Express", "Vite", "Docker", "AWS", "Git", "Linux", "Salesforce", "VirtualBox", "VSCode"] },
+  { category: "AI & Databases", items: ["OpenAI API", "Claude", "PostgreSQL", "MySQL", "SQLite", "REST APIs"] },
+  { category: "Networking & Security", items: ["WireGuard", "VPNs", "Wireshark", "tcpdump", "Networking", "JWT Auth", "Cybersecurity", "Compliance"] },
 ];
 
 const PROJECTS = [
@@ -38,9 +36,18 @@ const PROJECTS = [
     link: null,
     repo: null,
     status: "wip",
+  }, 
+    {
+    id: "04",
+    name: "VPN Server & Management App",
+    desc: "Final project for COMP 2100 (Network Programming). Developed a Python-based VPN management system using WireGuard, Linux, and VirtualBox, configuring an encrypted tunnel between a macOS client and an Ubuntu server with split tunneling and cryptographic peer authentication. Built an interactive CLI to manage connections, register and remove peers, monitor network traffic, validate configurations, and log admin activity. Used Wireshark and tcpdump to analyze packet encapsulation and encryption, passing 12 functionality tests with 0% packet loss across 40 ICMP requests in a local test environment.",
+    stack: ["Python", "WireGuard", "Linux", "VirtualBox", "Wireshark", "tcpdump"],
+    link: null,
+    repo: "https://github.com/marchesee/Wireguard-VPN-MANAGER",
+    status: "shipped",
   },
   {
-    id: "04",
+    id: "05",
     name: "Salesforce Security Platform",
     desc: "During my internship at AdMagic, I built a Salesforce login risk classifier flagging geographic and behavioral anomalies, authored corporate security policies covering incident response and password management, and reviewed Amazon's vendor compliance questionnaire — contributing directly to the company's security posture.",
     stack: ["Salesforce", "Apex", "Metadata API", "CSV Import", "Technical Writing", "Compliance"],
@@ -49,7 +56,7 @@ const PROJECTS = [
     status: "shipped",
   },
   {
-    id: "05",
+    id: "06",
     name: "The Spiral",
     desc: "A console-based game built in Java featuring custom game logic, ASCII art, and smooth controls — all implemented from scratch without any game framework.",
     stack: ["JavaScript", "HTML", "CSS"],
@@ -58,7 +65,7 @@ const PROJECTS = [
     status: "shipped",
   },
   {
-    id: "06",
+    id: "07",
     name: "Alvirdle",
     desc: "A Wordle-style word guessing game built for Alvirne High School — custom word list, daily puzzle rotation, and shareable results, all running in the browser with no backend.",
     stack: ["JavaScript", "HTML", "CSS"],
